@@ -28,6 +28,9 @@ tex/_build_*
 !tex/quaderns/**/*.pdf
 !tex/privat/**/*.pdf
 
+# --- Borradores: solo en local, nunca se suben ---
+/tex/draft/
+
 # --- Ajustes locales de Claude Code (personales, no del proyecto) ---
 .claude/settings.local.json
 
